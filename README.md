@@ -1,48 +1,94 @@
-<!-- Üst Banner -->
+<!-- Üst Minimalist Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:fe428e&height=200&section=header&text=Hi,%20I'm%20Sami&fontSize=50&fontColor=ffffff&desc=Backend-Focused%20Full-Stack%20Developer&descAlignY=65&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:0d1117&height=110&section=header&text=SEYYID%20SAMI%20BALLI&fontSize=34&fontColor=f0f6fc&fontAlignY=45&desc=BACKEND-FOCUSED%20FULL-STACK%20DEVELOPER&descAlignY=75&descSize=13&descColor=8b949e" width="100%" />
 </div>
 
-<!-- Profil Ziyaretçi Rozeti -->
+<!-- Dinamik Yazı Animasyonu -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SsB-dvlpr&label=Visits&color=fe428e&style=flat-square" alt="Profile views" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Architecting+scalable+end-to-end+systems.;Clean+backend+architecture+%26+solid+data+models.;Computer+Engineering+Student+%7C+Full-Stack+Builder." alt="Typing SVG" />
 </p>
 
-<!-- Hakkımda -->
+<!-- İletişim & Bağlantılar -->
 <p align="center">
-  I'm a Computer Engineering student at Kayseri University passionate about building scalable, end-to-end systems. I focus on backend architecture and modern full-stack web development, continuously exploring new technologies to solve real-world problems.
+  <a href="mailto:seyyidsamiballi242@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=f0f6fc&border=30363d" />
+  </a>
+  <a href="LINKEDIN_LINKINI_BURAYA_YAZ">
+    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" />
+  </a>
+  <a href="PORTFOY_SITEN_VARSA_BURAYA_YAZ">
+    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=f0f6fc" />
+  </a>
 </p>
 
----
+<br/>
 
-<!-- Teknoloji Yığını -->
-<h3 align="center">Technology Stack</h3>
+```csharp
+public sealed class Sami
+{
+    public string Role => "Backend-Focused Full-Stack Developer";
+    public string Education => "Computer Engineering @ Kayseri University";
+    public string[] CoreStack => ["C#", "ASP.NET Core", "TypeScript", "Next.js", "PostgreSQL"];
+    public string Focus => "End-to-end system design, relational databases & modern web architecture";
+    public string Philosophy => "Clean architecture, readable code, zero bloat.";
+}
+```
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-</p>
+<br/>
 
----
+### Tech Stack
 
-<!-- GitHub İstatistikleri -->
-<h3 align="center">My GitHub Stats</h3>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="160"><b>Backend & Core</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=cs,dotnet,c,py,fastapi&theme=dark" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Frontend</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite&theme=dark" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Data & Tooling</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=postgres,git,github,visualstudio,vscode,postman&theme=dark" />
+      </td>
+    </tr>
+  </table>
+</div>
 
-<p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SsB-dvlpr&show_icons=true&theme=radical&hide_border=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SsB-dvlpr&layout=compact&theme=radical&hide_border=true" />
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SsB-dvlpr&theme=radical&hide_border=true" />
-</p>
+### Activity & Metrics
+
+<!-- GitHub Actions ile çalışan Yılan Animasyonu (2. Adımdan sonra aktif olur) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SsB-dvlpr/SsB-dvlpr/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SsB-dvlpr/SsB-dvlpr/output/github-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/SsB-dvlpr/SsB-dvlpr/output/github-snake-dark.svg" />
+  </picture>
+</div>
+
+<br/>
+
+<!-- GitHub Dark temasıyla birebir uyumlu aktivite grafiği -->
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SsB-dvlpr&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=f0f6fc&area=true&area_color=58a6ff&border_color=30363d" />
+</div>
+
+<br/>
+
+<!-- İstatistik & Dil Kartları -->
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SsB-dvlpr&show_icons=true&hide=stars,issues&bg_color=0d1117&title_color=f0f6fc&text_color=8b949e&icon_color=58a6ff&border_color=30363d&rank_icon=github" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SsB-dvlpr&layout=compact&bg_color=0d1117&title_color=f0f6fc&text_color=8b949e&border_color=30363d" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SsB-dvlpr&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" />
+</div>
